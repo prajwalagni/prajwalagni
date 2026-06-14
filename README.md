@@ -1,4 +1,4 @@
-## Hi there 👋
+<!-- ## Hi there 👋 -->
 
 <!--
 **prajwalagni/prajwalagni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Prajwal S Agnihothri 👋
+
+## About Me
+- 🌱 I'm currently learning Git and version control
+- 💻 I'm interested in Flutter development, System Administration & Cybersecurity.
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/prajwal-s-agnihothri-481260322)
+
+## Projects
+- [git-learning-log](https://github.com/prajwalagni/git-learning-log) - My Git project tracking a learning log.
